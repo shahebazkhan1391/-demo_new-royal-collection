@@ -1,0 +1,84 @@
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--background);
+    height: 100%;
+}
+
+.product-image-link {
+    display: block;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.product-image-wrapper {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    width: 100%;
+}
+
+.product-image {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-details {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 1rem 0;
+    /* Add slight padding on mobile */
+}
+
+.product-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.product-category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gray-dark);
+}
+
+.product-price {
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+.product-title {
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.product-title a {
+    color: var(--foreground);
+}
+
+.product-sizes {
+    font-size: 0.875rem;
+    color: var(--gray-dark);
+    margin-bottom: 1.5rem;
+}
+
+.product-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    margin-top: auto;
+}
+
+.card-btn,
+.card-btn-whatsapp {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.75rem;
+    width: 100%;
+    text-align: center;
+}

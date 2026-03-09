@@ -1,0 +1,79 @@
+.shop-page {
+    padding-top: 4rem;
+}
+
+.shop-header {
+    margin-bottom: 3rem;
+}
+
+.shop-header h1 {
+    margin-bottom: 0.5rem;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 1.5rem;
+    font-family: inherit;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--gray-dark);
+}
+
+.filter-btn:hover {
+    border-color: var(--foreground);
+    color: var(--foreground);
+}
+
+.filter-btn.active {
+    background: var(--foreground);
+    color: var(--background);
+    border-color: var(--foreground);
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    /* Mobile: 1 per row */
+    gap: 2rem 1rem;
+    /* Adjust gap for mobile */
+}
+
+@media (min-width: 640px) {
+    .shop-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* Tablet: 2 per row */
+        gap: 3rem 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .shop-grid {
+        grid-template-columns: repeat(3, 1fr);
+        /* Desktop: 3 per row */
+    }
+}
+
+@media (min-width: 1280px) {
+    .shop-grid {
+        grid-template-columns: repeat(4, 1fr);
+        /* Large Desktop: 4 per row */
+    }
+}
+
+.empty-state {
+    text-align: center;
+    padding: 5rem 0;
+    color: var(--gray-dark);
+}

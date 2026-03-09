@@ -1,0 +1,64 @@
+.contact-header {
+    margin-bottom: 4rem;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    /* Tighter gap on small screens */
+}
+
+@media (min-width: 768px) {
+    .contact-layout {
+        grid-template-columns: 1fr 1.5fr;
+        gap: 4rem;
+    }
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.info-block h3 {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.info-block p {
+    margin-bottom: 0.5rem;
+}
+
+.whatsapp-block {
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.contact-wa-btn {
+    margin-top: 1rem;
+    width: 100%;
+    /* Full width tap target on mobile */
+}
+
+@media (min-width: 640px) {
+    .contact-wa-btn {
+        width: auto;
+    }
+}
+
+.contact-map {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    min-height: 300px;
+    /* Force minimum map height on mobile */
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
