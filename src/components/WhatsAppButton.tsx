@@ -9,7 +9,7 @@ export default function WhatsAppButton({
     className = '',
     text = 'Order on WhatsApp'
 }: WhatsAppButtonProps) {
-    const phoneNumber = '919960001290';
+    const phoneNumber = '9960001298';
     const defaultMessage = productName
         ? `Hi, I am interested in ordering the ${productName}. Is it available?`
         : 'Hi, I would like to know more about your collection.';

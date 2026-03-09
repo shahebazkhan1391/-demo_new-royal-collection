@@ -21,7 +21,7 @@ export default function Contact() {
 
                         <div className="info-block">
                             <h3>Contact Details</h3>
-                            <p>Phone: +91 9960001290</p>
+                            <p>Phone: +91 9960001298</p>
                         </div>
 
                         <div className="info-block">
