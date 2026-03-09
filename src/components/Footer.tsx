@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { CONTACT_PHONE_DISPLAY, TEL_URL } from '@/lib/constants';
 import './Footer.css';
 
 export default function Footer() {
@@ -21,7 +22,7 @@ export default function Footer() {
                 <div className="footer-contact">
                     <h4>Contact Us</h4>
                     <p>Paithan Gate, Aurangabad, Maharashtra</p>
-                    <p>Phone: +91 9960001298</p>
+                    <p>Phone: <a href={TEL_URL}>{CONTACT_PHONE_DISPLAY}</a></p>
                 </div>
             </div>
             <div className="footer-bottom">

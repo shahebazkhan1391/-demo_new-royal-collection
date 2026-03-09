@@ -1,4 +1,5 @@
 import WhatsAppButton from '@/components/WhatsAppButton';
+import { CONTACT_PHONE_DISPLAY, TEL_URL } from '@/lib/constants';
 import './page.css';
 
 export default function Contact() {
@@ -21,7 +22,7 @@ export default function Contact() {
 
                         <div className="info-block">
                             <h3>Contact Details</h3>
-                            <p>Phone: +91 9960001298</p>
+                            <p>Phone: <a href={TEL_URL}>{CONTACT_PHONE_DISPLAY}</a></p>
                         </div>
 
                         <div className="info-block">

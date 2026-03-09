@@ -1,3 +1,5 @@
+import { WHATSAPP_NUMBER } from '@/lib/constants';
+
 interface WhatsAppButtonProps {
     productName?: string;
     className?: string;
@@ -9,13 +11,12 @@ export default function WhatsAppButton({
     className = '',
     text = 'Order on WhatsApp'
 }: WhatsAppButtonProps) {
-    const phoneNumber = '9960001298';
     const defaultMessage = productName
         ? `Hi, I am interested in ordering the ${productName}. Is it available?`
         : 'Hi, I would like to know more about your collection.';
 
     const encodedMessage = encodeURIComponent(defaultMessage);
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
 
     return (
         <a
